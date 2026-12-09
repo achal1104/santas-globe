@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+body{background:#F6EBDD;color:#3b1a14;margin:0;font-family:system-ui,sans-serif}
+.snow{position:fixed;top:-20px;pointer-events:none;z-index:40;color:#fff;text-shadow:0 0 3px #9ab;animation:fall linear infinite}
+@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
+.bulb{width:12px;height:16px;border-radius:50%;animation:bl 1.6s infinite}
+@keyframes bl{50%{opacity:.25}}
+.bob{animation:bob 3s ease-in-out infinite}@keyframes bob{50%{transform:translateY(-14px) rotate(3deg)}}
+.spin{animation:sp 1s linear infinite}@keyframes sp{to{transform:rotate(360deg)}}
+.btn{transition:.2s}.btn:hover{transform:scale(1.05)}.btn:active{transform:scale(.97)}
